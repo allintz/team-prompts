@@ -1,0 +1,4 @@
+interface:
+  display_name: "Team Prompts"
+  short_description: "Set up a shared prompt and improve it together"
+  default_prompt: "Use $team-prompts to help my team set up a shared Google Drive project for testing and improving a prompt."
