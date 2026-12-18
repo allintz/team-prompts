@@ -6,6 +6,32 @@ One person tests a prompt in Codex. A colleague highlights a sentence in the out
 
 Team Prompts helps you set this up in a shared Google Drive folder. Each version keeps its own prompt, test results and feedback. Anyone with access can start from one **Start here** link, even in a brand-new chat.
 
+## What the skill does
+
+1. **Set up or join a project.** Tell the assistant what the prompt should do and how you'll know if it worked. It can build the shared folder around an existing prompt or help you write the first one. A teammate can join with the **Start here** link and see which version the team is using.
+2. **Test a prompt.** Pick a version and an example. The assistant tries the prompt in a fresh session when possible, keeping past reviews out of the test. It saves the original answer alongside a record of the input, version and model so a teammate can check the result.
+3. **Review the output.** Discuss it in chat or highlight a passage in Google Docs and leave a comment. The assistant can read the discussion, connect each suggestion to the example that prompted it and record feedback you choose to share. Questions that need a person with the right expertise go on a separate list.
+4. **Draft a revision.** Ask what the team would change. The assistant points out disagreements, shows the old and proposed wording side by side and explains what each edit might make worse. You can test the draft on the original failure and a case that already worked.
+5. **Publish to the team.** When asked, the assistant makes a new version folder, records what changed and links it from the index. You choose when to make it current. Teammates can still inspect every earlier prompt and its original results.
+
+### Where everything goes
+
+```text
+Project folder
+├── Start here         Current prompt, links and version history
+├── Team guide         Goals, checks and team preferences
+├── Inputs             Examples to test
+├── Versions
+│   ├── v1
+│   │   ├── Prompt     Exactly what the model receives before the input
+│   │   ├── Runs       One document per test, with comments on the output
+│   │   └── Feedback   Reviews and links to the relevant passages
+│   └── v2             Same layout, with its own runs and feedback
+└── Open questions     Questions, sources, status and answers
+```
+
+You can ask for any one step. Reviewing an output doesn't start a rewrite, and drafting a change leaves the team's current prompt in place.
+
 ## Get started
 
 1. Download the [skill ZIP](https://github.com/allintz/team-prompts/releases/latest/download/team-prompts.zip). Unzip it and keep the whole `team-prompts` folder together. You can ask your assistant to install it for you, or put the folder in the location below.
